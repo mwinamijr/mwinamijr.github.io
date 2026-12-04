@@ -124,9 +124,12 @@ const About: React.FC = () => {
               </div>
 
               <p className="text-gray-600 leading-relaxed">
-                I lead TechDometz, where we build School ERP, hospital and
-                pharmacy systems, offline-first POS and custom software for
-                institutions across Tanzania. I still write code every day —
+                I lead TechDometz. Our first client, Hayatul Islamiya Complex,
+                runs its website, school information system and staff app on
+                software I built, and we are developing ShuleOne, ElimuHub,
+                AfyaOne, PochiMoja and Kishamba Media for more clients. In 2027
+                we open a repair hub, electronics, plastics and studio ventures
+                in Mwanza. I still write code every day —
                 React and TypeScript on the frontend, Django and Python on the
                 backend, React Native for mobile — and I bring a designer's eye
                 from years of graphics, video, VFX and Blender 3D work.

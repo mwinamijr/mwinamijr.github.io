@@ -54,8 +54,9 @@ const Home: React.FC = () => (
             <p>
               I founded <strong className="text-gray-800">{companyName}</strong> in 2019 to
               build the software, AI and IT infrastructure behind East Africa's schools,
-              hospitals, businesses and government offices — School ERP, HMS, Pharmacy and
-              offline-first POS systems among them.
+              hospitals, businesses and government offices. Hayatul Islamiya Complex runs its
+              website, school information system and staff app on my work, and ShuleOne,
+              ElimuHub, AfyaOne, PochiMoja and Kishamba Media are on the way.
             </p>
             <p>
               Hands-on, I'm a full-stack developer (React, Django, React Native), and a

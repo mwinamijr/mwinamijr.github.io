@@ -100,7 +100,9 @@ const Resume: React.FC = () => {
       location: "TechDometz, Dar es Salaam",
       items: [
         "Founded and lead TechDometz: software, AI, creative media, electronics and IT services",
-        "Lead architecture and development of School ERP, TechDometz Learn, HMS, Pharmacy and POS products",
+        "Built and run the live website, school information system (SIS) and staff mobile app for Hayatul Islamiya Complex",
+        "Architect and build ShuleOne, ElimuHub, AfyaOne, PochiMoja and Kishamba Media (in development)",
+        "Planning four ventures opening in Mwanza in 2027: Repair Hub, Electronics, Plastics and Studios",
         "Senior full-stack developer (React, TypeScript, Django, React Native)",
         "Direct brand, design, video, VFX and 3D work for clients and products",
       ],

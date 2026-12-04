@@ -78,7 +78,7 @@ const Services: React.FC = () => {
               >
                 {companyName}
               </a>
-              . For ready-made systems (School ERP, HMS, Pharmacy, POS),
+              . For products (ShuleOne, ElimuHub, AfyaOne, PochiMoja, Kishamba Media),
               electronics, networking and IT support, see the company site.
             </p>
           </div>
